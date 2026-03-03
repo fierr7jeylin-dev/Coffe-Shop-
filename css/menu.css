@@ -1,0 +1,168 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:#f3f4f5;
+}
+
+/* NAVBAR */
+header{
+    width: 100%;
+    height: 100px;
+}
+
+.navbar{
+background:#3b141c;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+color:white;
+}
+
+.logo{
+font-family:'Miniver', cursive;
+font-size:28px;
+color:white;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+color:#f3961c;
+}
+
+.icon{
+font-size:18px;
+cursor:pointer;
+}
+
+/* MENU SECTION */
+
+.menu-section{
+padding:60px 80px;
+text-align:center;
+}
+
+.menu-section h1{
+font-size:40px;
+color:#3b141c;
+letter-spacing:2px;
+}
+
+.linea{
+width:80px;
+height:6px;
+background:#f3961c;
+margin:10px auto 50px auto;
+border-radius:5px;
+}
+
+/* CARDS */
+
+.cards-container{
+display:grid;
+grid-template-columns:repeat(3, 1fr);
+gap:50px;
+}
+
+.card{
+background:#3b141c;
+color:white;
+padding:30px 25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:150px;
+height:auto;
+margin-bottom:20px;
+}
+
+.card h3{
+margin-bottom:10px;
+font-size:18px;
+}
+
+.card p{
+font-size:14px;
+margin-bottom:20px;
+opacity:0.9;
+}
+
+/* BOTONES */
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.btn{
+background:#f3961c;
+border:none;
+padding:8px 18px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#d97f10;
+}
+
+.btn-outline{
+background:#f3961c;
+border:none;
+padding:8px 18px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn-outline:hover{
+background:#d97f10;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+.cards-container{
+grid-template-columns:repeat(2, 1fr);
+}
+}
+
+@media(max-width:600px){
+.cards-container{
+grid-template-columns:1fr;
+}
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+}
